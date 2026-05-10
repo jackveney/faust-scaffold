@@ -1,0 +1,377 @@
+.page {
+  width: min(100%, 1040px);
+  margin: 0 auto;
+  padding: 46px 18px 70px;
+  color: #111a48;
+  background: #ffffff;
+  font-family: Poppins, sans-serif;
+}
+
+.hero {
+  max-width: 760px;
+  margin: 0 auto 42px;
+  text-align: center;
+}
+
+.hero h1 {
+  margin: 0 0 20px;
+  font-size: 38px;
+  font-weight: 600;
+  line-height: 0.96;
+}
+
+.hero p {
+  margin: 0;
+  font-size: 21px;
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.section {
+  margin: 0 0 52px;
+}
+
+.sectionHeading {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  gap: 14px;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.sectionHeading h2 {
+  margin: 0;
+  color: #111a48;
+  font-size: 31px;
+  font-weight: 600;
+  line-height: 0.98;
+}
+
+.section p {
+  margin: 0 0 20px;
+  color: #000000;
+  font-size: 18px;
+  line-height: 1.58;
+}
+
+.icon {
+  position: relative;
+  display: block;
+  width: 35px;
+  height: 35px;
+  color: #202852;
+}
+
+.calendarIcon {
+  border: 3px solid currentColor;
+  border-radius: 3px;
+}
+
+.calendarIcon::before {
+  position: absolute;
+  top: 7px;
+  left: -3px;
+  width: calc(100% + 6px);
+  height: 3px;
+  content: "";
+  background: currentColor;
+}
+
+.calendarIcon::after {
+  position: absolute;
+  top: -8px;
+  left: 6px;
+  width: 17px;
+  height: 9px;
+  content: "";
+  border-right: 3px solid currentColor;
+  border-left: 3px solid currentColor;
+}
+
+.missionIcon::before {
+  position: absolute;
+  left: 5px;
+  bottom: 5px;
+  width: 25px;
+  height: 9px;
+  content: "";
+  border-bottom: 6px solid currentColor;
+  border-left: 7px solid transparent;
+  border-radius: 14px;
+}
+
+.missionIcon::after {
+  position: absolute;
+  left: 11px;
+  top: 3px;
+  width: 13px;
+  height: 13px;
+  content: "";
+  background: currentColor;
+  transform: rotate(45deg);
+}
+
+.memoryIcon::before,
+.memoryIcon::after {
+  position: absolute;
+  content: "";
+  border: 3px solid currentColor;
+  border-radius: 50%;
+}
+
+.memoryIcon::before {
+  top: 7px;
+  left: 3px;
+  width: 21px;
+  height: 15px;
+}
+
+.memoryIcon::after {
+  right: 1px;
+  bottom: 4px;
+  width: 18px;
+  height: 13px;
+}
+
+.historyIcon {
+  border: 3px solid currentColor;
+  border-radius: 50%;
+}
+
+.historyIcon::before {
+  position: absolute;
+  left: 15px;
+  top: 6px;
+  width: 3px;
+  height: 13px;
+  content: "";
+  background: currentColor;
+  transform-origin: bottom center;
+}
+
+.historyIcon::after {
+  position: absolute;
+  left: 16px;
+  top: 16px;
+  width: 10px;
+  height: 3px;
+  content: "";
+  background: currentColor;
+}
+
+.archiveIcon::before {
+  position: absolute;
+  inset: 6px 3px 5px;
+  content: "";
+  border: 3px solid currentColor;
+  border-top-width: 8px;
+}
+
+.archiveIcon::after {
+  position: absolute;
+  top: 11px;
+  left: 12px;
+  width: 12px;
+  height: 3px;
+  content: "";
+  background: currentColor;
+}
+
+.updateIcon::before {
+  position: absolute;
+  left: 5px;
+  top: 4px;
+  width: 21px;
+  height: 27px;
+  content: "";
+  border: 3px solid currentColor;
+  border-radius: 12px 12px 5px 5px;
+}
+
+.updateIcon::after {
+  position: absolute;
+  left: 13px;
+  bottom: 1px;
+  width: 10px;
+  height: 3px;
+  content: "";
+  background: currentColor;
+}
+
+.centeredAction {
+  display: flex;
+  justify-content: center;
+  margin: 18px 0 20px;
+}
+
+.buttonGrid,
+.updateActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  margin: 18px 0 20px;
+}
+
+.buttonLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 240px;
+  min-height: 56px;
+  padding: 12px 24px;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.15;
+  background: #202852;
+  text-align: center;
+  text-decoration: none;
+}
+
+.buttonLink:hover,
+.buttonLink:focus-visible,
+.socialButton:hover,
+.socialButton:focus-visible {
+  background: #324a6d;
+  outline: none;
+}
+
+.worshipImage,
+.mustardImage {
+  display: block;
+  width: min(100%, 405px);
+  height: auto;
+  margin: 0 auto;
+}
+
+.worshipImage {
+  aspect-ratio: 2048 / 756;
+  object-fit: cover;
+}
+
+.mustardImage {
+  width: min(100%, 405px);
+}
+
+.previewTitle,
+.smallHeading {
+  margin: 26px 0 20px;
+  color: #111a48;
+  font-size: 21px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.timeline {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.timelineItem {
+  padding: 18px;
+  background: #f4f5f7;
+  border-top: 4px solid #cb6f37;
+}
+
+.timelineItem h4 {
+  margin: 0 0 10px;
+  color: #111a48;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.timelineItem a {
+  display: inline-flex;
+  margin-bottom: 12px;
+  color: #1c244b;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.timelineItem p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+.archiveFigure {
+  width: min(100%, 680px);
+  margin: 22px auto 0;
+}
+
+.archiveFigure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.archiveFigure figcaption {
+  margin-top: 8px;
+  color: #333333;
+  font-size: 14px;
+  text-align: center;
+}
+
+.socialButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 600;
+  background: #202852;
+  text-transform: uppercase;
+}
+
+.note {
+  text-align: center;
+}
+
+.thanks {
+  max-width: 800px;
+  margin: 34px auto 0;
+  color: #111a48;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.5;
+  text-align: center;
+}
+
+@media (max-width: 760px) {
+  .hero h1 {
+    font-size: 32px;
+    line-height: 1.08;
+  }
+
+  .hero p {
+    font-size: 18px;
+  }
+
+  .sectionHeading {
+    grid-template-columns: 36px minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .sectionHeading h2 {
+    font-size: 26px;
+    line-height: 1.08;
+  }
+
+  .section p {
+    font-size: 16px;
+  }
+
+  .timeline {
+    grid-template-columns: 1fr;
+  }
+
+  .buttonLink {
+    width: 100%;
+    min-width: 0;
+  }
+}

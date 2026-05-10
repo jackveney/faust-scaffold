@@ -1,8 +1,8 @@
 import { gql, useQuery } from "@apollo/client";
 import Head from "next/head";
 import EntryHeader from "../components/EntryHeader";
-import Footer from "../components/Footer";
-import Header from "../components/Header";
+import Footer from "../components/footer";
+import Header from "../components/header";
 import { SITE_DATA_QUERY } from "../queries/SiteSettingsQuery";
 import { HEADER_MENU_QUERY } from "../queries/MenuQueries";
 import { getNextStaticProps } from "@faustwp/core";
@@ -51,7 +51,6 @@ export default function SinglePage(props) {
     return <p>No pages have been published</p>;
   }
 
-
   const siteData = siteDataQuery?.data?.generalSettings || {};
   const menuItems = headerMenuDataQuery?.data?.primaryMenuItems?.nodes || {
     nodes: [],
@@ -81,7 +80,6 @@ export default function SinglePage(props) {
   );
 }
 
-
 SinglePage.queries = [
   {
     query: PAGE_QUERY,
@@ -95,5 +93,8 @@ SinglePage.queries = [
   },
   {
     query: HEADER_MENU_QUERY,
+  },
+  {
+    query: Footer.query,
   },
 ];

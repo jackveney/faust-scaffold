@@ -1,0 +1,218 @@
+.page {
+  width: min(100%, 980px);
+  margin: 0 auto;
+  padding: 44px 10px 70px;
+  background: #ffffff;
+  color: #071449;
+  font-family: Poppins, sans-serif;
+}
+
+.hero {
+  max-width: 720px;
+  margin: 0 auto 46px;
+  text-align: center;
+}
+
+.hero h1 {
+  margin: 0 0 18px;
+  font-size: 38px;
+  font-weight: 600;
+  line-height: 1.16;
+}
+
+.hero p {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.16;
+}
+
+.locationGrid {
+  display: grid;
+  grid-template-columns: minmax(220px, 0.95fr) minmax(0, 1.95fr);
+  gap: 30px;
+  align-items: start;
+  margin-bottom: 56px;
+}
+
+.buildingImage img,
+.parkingMap img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.buildingImage img {
+  aspect-ratio: 1.25 / 1;
+  object-fit: cover;
+}
+
+.locationDetails h2,
+.parkingText h2 {
+  margin: 0 0 22px;
+  color: #071449;
+  font-size: 29px;
+  font-weight: 600;
+  line-height: 0.98;
+}
+
+.locationDetails address {
+  margin: 0 0 30px;
+  font-style: normal;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.locationDetails p,
+.accessCopy p,
+.parkingText p,
+.parkingNotes p {
+  margin: 0 0 22px;
+  color: #000000;
+  font-size: 18px;
+  line-height: 1.55;
+}
+
+.locationDetails strong {
+  font-weight: 600;
+}
+
+.accessGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(320px, 1fr);
+  gap: 28px;
+  align-items: start;
+  margin-bottom: 64px;
+}
+
+.mapFrame {
+  overflow: hidden;
+  background: #e5e5e5;
+  border-radius: 2px;
+  aspect-ratio: 16 / 9;
+}
+
+.mapFrame iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 300px;
+  border: 0;
+}
+
+.parkingSection {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(250px, 0.85fr);
+  gap: 44px;
+  align-items: start;
+  margin-bottom: 38px;
+}
+
+.parkingText h2 {
+  margin-bottom: 24px;
+}
+
+.contactButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 190px;
+  min-height: 40px;
+  margin: 22px 0 0 168px;
+  padding: 9px 18px;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  background: #1c244b;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+.contactButton:hover,
+.contactButton:focus-visible {
+  background: #324a6d;
+  outline: none;
+}
+
+.parkingMap {
+  display: block;
+  margin-top: 58px;
+}
+
+.parkingNotes {
+  max-width: 690px;
+}
+
+.parkingNotes h3 {
+  margin: 0 0 16px;
+  color: #071449;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.parkingNotes p + h3 {
+  margin-top: 18px;
+}
+
+@media (max-width: 760px) {
+  .page {
+    padding-right: 18px;
+    padding-left: 18px;
+  }
+
+  .locationGrid,
+  .accessGrid,
+  .parkingSection {
+    grid-template-columns: 1fr;
+  }
+
+  .buildingImage {
+    max-width: 420px;
+  }
+
+  .parkingMap {
+    max-width: 420px;
+    margin: 0 auto;
+  }
+
+  .contactButton {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 640px) {
+  .page {
+    padding-top: 34px;
+  }
+
+  .hero {
+    margin-bottom: 34px;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  .hero p {
+    font-size: 18px;
+  }
+
+  .locationDetails h2,
+  .parkingText h2 {
+    font-size: 25px;
+    line-height: 1.08;
+  }
+
+  .locationDetails address,
+  .locationDetails p,
+  .accessCopy p,
+  .parkingText p,
+  .parkingNotes p {
+    font-size: 16px;
+  }
+
+  .parkingNotes h3 {
+    font-size: 21px;
+  }
+}

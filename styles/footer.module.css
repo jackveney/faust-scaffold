@@ -1,11 +1,211 @@
 .footer {
-  text-align: center;
-  padding: 2rem;
-  border-top: 1px solid #e1e1e1;
   margin-top: auto;
+  color: #1c244b;
+  font-family: Poppins, sans-serif;
+  background: #ececec;
 }
 
 .footer a {
-  color: royalblue;
-  margin: 0 0.5rem 0 0;
+  color: inherit;
+  text-decoration: underline;
+}
+
+.cardBand {
+  margin-top: 50px;
+  padding: 20px 0 0;
+  background: #ececec;
+}
+
+.cardGrid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: min(100%, 1140px);
+  margin: 0 auto;
+}
+
+.cardColumn {
+  flex: 0 1 25%;
+  min-width: 0;
+}
+
+.imageLink {
+  display: block;
+  padding: 0 10px 20px;
+}
+
+.imageLink img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.cardTitle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100px;
+  padding: 16px;
+  color: #1c244b;
+  font-weight: 600;
+  text-align: center;
+  background: #f3f5f8;
+}
+
+.giveNote {
+  margin: 0;
+  padding: 0 10px;
+  color: #333333;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.giveNote p {
+  margin: 0;
+}
+
+.giveNote em {
+  font-style: italic;
+}
+
+.giveNote a {
+  text-decoration: underline;
+}
+
+.infoBand {
+  padding: 0 0 40px;
+  background: #ececec;
+}
+
+.infoGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 40px;
+  width: min(100%, 1140px);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.infoColumn {
+  text-align: center;
+}
+
+.infoColumn h2,
+.infoColumn h3,
+.contactContent h2,
+.contactContent h3 {
+  margin: 10px 0 10px;
+  color: #1c244b;
+  font-size: 1.17em;
+  font-weight: 600;
+  line-height: 1;
+  text-align: center;
+}
+
+.infoColumn p,
+.contactContent p {
+  margin: 0 0 10px;
+  color: #333333;
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.socialLinks {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+}
+
+.socialLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  color: #ffffff;
+  background: #1c244b;
+  border-radius: 10%;
+  text-decoration: none;
+  transition:
+    background-color 200ms ease,
+    transform 200ms ease;
+}
+
+.socialLink:hover,
+.socialLink:focus-visible {
+  background: #324a6d;
+  outline: none;
+  transform: translateY(-1px);
+}
+
+.socialLink svg {
+  width: 25px;
+  height: 25px;
+  fill: currentColor;
+}
+
+.copyrightBand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 0 20px 20px;
+  background: #ececec;
+  text-align: center;
+}
+
+.footerLogo {
+  display: block;
+  width: 15%;
+  min-width: 140px;
+  max-width: 220px;
+}
+
+.footerLogo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.copyrightText {
+  color: #333333;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.copyrightText p {
+  margin: 0 0 8px;
+}
+
+@media (max-width: 1024px) {
+  .infoBand {
+    padding: 90px 25px;
+  }
+
+  .infoGrid {
+    gap: 20px;
+    padding: 0;
+  }
+}
+
+@media (max-width: 767px) {
+  .infoBand {
+    padding: 75px 20px 50px;
+  }
+
+  .infoGrid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .footerLogo {
+    width: 38%;
+  }
+
+  .cardColumn {
+    flex-basis: 50%;
+  }
 }
